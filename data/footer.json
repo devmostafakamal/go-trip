@@ -1,0 +1,35 @@
+[
+  {
+    "title": "Help",
+    "links": [
+      { "label": "Privacy Settings", "href": "#" },
+      { "label": "Log in", "href": "#" },
+      { "label": "Company Details", "href": "#" }
+    ]
+  },
+  {
+    "title": "Policies",
+    "links": [
+      { "label": "Cookie policy", "href": "#" },
+      { "label": "Privacy policy", "href": "#" },
+      { "label": "Terms of service", "href": "#" },
+      { "label": "Company Details", "href": "#" }
+    ]
+  },
+  {
+    "title": "Company",
+    "links": [
+      { "label": "About Us", "href": "#" },
+      { "label": "Careers", "href": "#" },
+      { "label": "Press", "href": "#" }
+    ]
+  },
+  {
+    "title": "Explore",
+    "links": [
+      { "label": "Destinations", "href": "#" },
+      { "label": "Deals", "href": "#" },
+      { "label": "Inspiration", "href": "#" }
+    ]
+  }
+]

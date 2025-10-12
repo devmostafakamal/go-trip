@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: "Jost", sans-serif;
+  /* bg */
+  --nav-bg-primary: #1e3a8a;
+  --bg-secondary-color: #000000;
+  --bg-bgWhite: #ffffff;
+  /* --bg-bgblack: */
+
+  /* for text */
+  --text-primary: #ffffff;
+  --text-secondarys: #1e3a8a;
+  --text-muted: #999999;
+  --text-accent: #0070f3;
+  --text-error: #ff4d4f;
+  --text-warning: #faad14;
+  --text-success: #52c41a;
+  --text-info: #1890ff;
+  --text-inverted: #441e1e;
+  --text-link-hover: #03522a;
+  --text-gray1: #4a5565;
+  --text-gray2: #364153;
+
+  /* for button */
+  --button-bg-primary: #ffffff;
+  --button-bg-secondary: #1e3a8a;
+  --button-bg1: #087083;
+  --button-hover-bg1: #dbeafe;
+  --button-hover-bg2: #60a5fa;
+
+  /* for border */
+  --border-primary: #ffffff;
+
+  /* for icons  */
+
+  --icons-primary-color: #df15f1;
+
+  --foreground: #171717;
+
+  /* input */
+  --input-border-primary: #d1d5dc;
+  --input-bg1: #f3f4f6;
+}
+
+/* === Dark Mode Variables === */
+.dark {
+  /* overall */
+  --nav-bg-primary: #0f172a;
+  --bg-secondary-color: #1a1a1a;
+  --bg-bgWhite: #121212;
+
+  /* text */
+  --text-primary: #ededed;
+  --text-secondarys: #60a5fa;
+  --text-muted: #aaaaaa;
+  --text-accent: #3399ff;
+  --text-error: #ff6b6b;
+  --text-warning: #ffc53d;
+  --text-success: #73d13d;
+  --text-info: #40a9ff;
+  --text-inverted: #ffe6e6;
+  --text-link-hover: #00ff99;
+
+  /* button */
+  --button-bg-primary: #1f2937;
+  --button-bg-secondary: #0f172a;
+  --button-bg1: #0d4d4d;
+  --button-hover-bg1: #1e40af;
+  --button-hover-bg2: #2563eb;
+  --button-border1: #d1d5dc;
+
+  --border-primary: #444444;
+  --icons-primary-color: #e066ff;
+  --foreground: #ededed;
+
+  /* input */
+  --input-border-primary: #d1d5dc;
+}
+
+@theme inline {
+  /* for text  */
+  --color-textOne: var(--text-error);
+  --color-textPrimary: var(--text-primary);
+  --color-gray1: var(--text-gray1);
+  --color-gray2: var(--text-gray2);
+  /* for bg */
+  --color-bgWhite: var(--bg-bgWhite);
+
+  /* for input */
+  --color-inputBorder: var(--input-border-primary);
+  --color-inputBg1: var(--input-bg1);
+  /* for button */
+  --color---button-border1: var(--button-border1);
+
+  --color-mostafa: var(--text-error);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  /* color: var(--foreground); */
+  font-family: var(--font-sans);
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+/* Small utility: ensure cursor pointer available for non-tailwind cases */
+.cursor-pointer {
+  cursor: pointer;
+}
+button {
+  @apply cursor-pointer;
+}
